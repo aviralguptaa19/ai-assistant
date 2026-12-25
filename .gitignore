@@ -1,0 +1,23 @@
+# Python / IDE
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets: never commit
+.env
+.env.*
+credentials.json
+client_secret*.json
+token*.json
+*.pem
+*.key
+
+# Local data: personal memory, OAuth token, logs
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log

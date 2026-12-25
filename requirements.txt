@@ -1,0 +1,9 @@
+claude-agent-sdk==0.2.190
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+apscheduler>=3.10,<4
+streamlit
+pandas
+python-dateutil
+tzlocal
